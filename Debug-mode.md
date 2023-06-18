@@ -1,0 +1,3 @@
+- Open ``converter.py``
+- Remove the comment in ``line 9`` to overwrite the Debug mode
+- Debug mode on true just lets the terminal stay opened.
