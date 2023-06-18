@@ -1,0 +1,3 @@
+- Download the new ``WFC_Installer.py``
+- Run ``WFC_Installer.py``
+- WFC is now successfully updated (it replaced the old WFC)
