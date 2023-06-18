@@ -1,0 +1,3 @@
+- Move the repository into any folder, which you won't touch at any time (Documents Folder, User Folder etc.)
+- Run ``WFC_Installer.py``
+- WFC is now successfully installed
