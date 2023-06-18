@@ -1,0 +1,2 @@
+- Run ``WFC_Uninstall.py``
+- WFC should now be uninstalled. If not, open an issue.
